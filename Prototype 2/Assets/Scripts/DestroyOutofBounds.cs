@@ -20,6 +20,7 @@ public class DestroyOutofBounds : MonoBehaviour
         }
         else if (transform.position.z < bottomBoundary)
         {
+            Debug.Log("Game Over!");
             Destroy(gameObject);
         }
 

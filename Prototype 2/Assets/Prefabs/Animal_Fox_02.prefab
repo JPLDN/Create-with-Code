@@ -452,6 +452,8 @@ GameObject:
   - component: {fileID: 6540099538910027929}
   - component: {fileID: 2227556862071849320}
   - component: {fileID: 4148838397018756761}
+  - component: {fileID: 6797906018561947835}
+  - component: {fileID: 3045307220506817770}
   m_Layer: 0
   m_Name: Animal_Fox_02
   m_TagString: Untagged
@@ -531,6 +533,39 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bbf7a6cfa11d14c46a67e86e13021e1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!65 &6797906018561947835
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3123635804817252946}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.033187535, y: 0.19467063, z: 0.28511125}
+  m_Center: {x: 0.0009787306, y: 0.0977324, z: 0.0035917282}
+--- !u!114 &3045307220506817770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3123635804817252946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a60f8337ce7d984aae3a3ce78d5089c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &3864762349072324640

@@ -331,6 +331,8 @@ GameObject:
   - component: {fileID: 7895489539294639410}
   - component: {fileID: 1709125166759518277}
   - component: {fileID: 807357270365725198}
+  - component: {fileID: 2684378429204912846}
+  - component: {fileID: 5197058773615623908}
   m_Layer: 0
   m_Name: Animal_Horse_Black
   m_TagString: Untagged
@@ -404,6 +406,39 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bbf7a6cfa11d14c46a67e86e13021e1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!65 &2684378429204912846
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535660253492286420}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 8.732624, y: 37.324318, z: 37.243237}
+  m_Center: {x: -0.20514488, y: 18.162157, z: 1.2567544}
+--- !u!114 &5197058773615623908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535660253492286420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a60f8337ce7d984aae3a3ce78d5089c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &3045915252031156607
